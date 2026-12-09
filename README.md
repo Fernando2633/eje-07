@@ -14,6 +14,7 @@ src/main/java/com/webclient/ejercicio7/
 │   ├── EntrenadorModelAssembler.java    # Capa HATEOAS: Ensamblado de hipermedios de Entrenador
 │   └── VehiculoModelAssembler.java      # Capa HATEOAS: Ensamblado de hipermedios de Vehiculo
 ├── config/
+│   ├── DatabaseConfig.java              # Configuración de DataSource H2 en memoria
 │   └── DataLoader.java                  # Carga de datos iniciales en BD H2
 ├── configuration/
 │   └── SwaggerConfig.java               # Configuración OpenAPI 3 con @OpenAPIDefinition e @Info
@@ -32,6 +33,8 @@ src/main/java/com/webclient/ejercicio7/
 │   ├── EntrenadorRepository.java        # Spring Data JPA para Entrenador
 │   └── VehiculoRepository.java          # Spring Data JPA para Vehiculo
 ├── service/
+│   ├── EntrenadorService.java           # Interfaz de lógica de negocio de Entrenador
+│   ├── EntrenadorServiceImpl.java       # Implementación de lógica de negocio de Entrenador
 │   ├── VehiculoService.java             # Interfaz de lógica de negocio de Vehiculo
 │   └── VehiculoServiceImpl.java         # Implementación y validación de parámetros de Vehiculo
 └── Ejercicio7Application.java           # Clase principal de arranque
@@ -83,7 +86,7 @@ Se implementaron múltiples mecanismos de validación y control para el caso de 
 
 Siguiendo la guía de configuración y las anotaciones requeridas:
 
-- **Clase de Configuración**: [SwaggerConfig.java](file:///c:/Users/javie/OneDrive/Documentos/Universidad/Desarrollo_apps_WC/ejercicio7/src/main/java/com/webclient/ejercicio7/configuration/SwaggerConfig.java) en el paquete `configuration` usando:
+- **Clase de Configuración**: [SwaggerConfig.java](src/main/java/com/webclient/ejercicio7/configuration/SwaggerConfig.java) en el paquete `configuration` usando:
   - `@OpenAPIDefinition`
   - `@Info` (`title`, `version`, `description`, `termsOfService`, `@Contact`, `@License`)
   - `servers = { @Server(...) }`
@@ -119,9 +122,17 @@ http://localhost:8080/swagger-ui.html
 
 ---
 
-## 🧪 6. Ejecución de Pruebas
+## 🧪 6. Ejecución Local y Pruebas
 
-Para ejecutar las 19 pruebas automatizadas (incluyendo las pruebas de parámetros inválidos y HATEOAS):
+Para clonar y ejecutar el proyecto localmente:
+
+```bash
+git clone https://github.com/Fernando2633/eje-07.git
+cd eje-07
+./mvnw spring-boot:run
+```
+
+Para ejecutar las pruebas automatizadas (incluyendo validaciones de parámetros inválidos y HATEOAS):
 
 ```bash
 ./mvnw test

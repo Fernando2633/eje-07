@@ -1,6 +1,6 @@
 services:
   - type: web
-    name: api-entrenadores-hateoas
+    name: eje-07-api-hateoas
     env: docker
     plan: free
     dockerfilePath: Dockerfile

@@ -11,9 +11,9 @@
 	<groupId>com.webclient</groupId>
 	<artifactId>ejercicio7</artifactId>
 	<version>0.0.1-SNAPSHOT</version>
-	<name/>
-	<description/>
-	<url/>
+	<name>ejercicio7</name>
+	<description>API RESTful de Vehículos y Entrenadores con Spring Boot 3, HATEOAS y OpenAPI 3</description>
+	<url>https://github.com/Fernando2633/eje-07</url>
 	<licenses>
 		<license/>
 	</licenses>
@@ -21,10 +21,10 @@
 		<developer/>
 	</developers>
 	<scm>
-		<connection/>
-		<developerConnection/>
+		<connection>scm:git:https://github.com/Fernando2633/eje-07.git</connection>
+		<developerConnection>scm:git:https://github.com/Fernando2633/eje-07.git</developerConnection>
 		<tag/>
-		<url/>
+		<url>https://github.com/Fernando2633/eje-07</url>
 	</scm>
 	<properties>
 		<java.version>17</java.version>

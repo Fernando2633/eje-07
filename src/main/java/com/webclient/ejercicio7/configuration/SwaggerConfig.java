@@ -10,14 +10,14 @@ import org.springframework.context.annotation.Configuration;
 @Configuration
 @OpenAPIDefinition(
         info = @Info(
-                title = "API RESTful de Gestión de Vehículos",
+                title = "API RESTful de Vehículos y Entrenadores",
                 version = "1.0.0",
-                description = "API RESTful desarrollada en Spring Boot 3 con Arquitectura por Capas, soporte HATEOAS (Nivel 3 del Modelo de Madurez de Richardson), validación estricta de parámetros inválidos y documentación completa con OpenAPI 3 / Swagger.",
-                termsOfService = "https://www.kranio.io/terminos",
+                description = "API RESTful desarrollada en Spring Boot 3 con Arquitectura por Capas, soporte HATEOAS (Nivel 3 del Modelo de Madurez de Richardson), validación de parámetros y documentación con OpenAPI 3 / Swagger.",
+                termsOfService = "https://github.com/Fernando2633/eje-07",
                 contact = @Contact(
-                        name = "Equipo de Desarrollo - Vehículos API",
-                        email = "soporte.vehiculos@kranio.io",
-                        url = "https://www.kranio.io"
+                        name = "Fernando - Desarrollo Web Cliente",
+                        email = "fernando2633@users.noreply.github.com",
+                        url = "https://github.com/Fernando2633/eje-07"
                 ),
                 license = @License(
                         name = "Apache 2.0",
@@ -26,7 +26,7 @@ import org.springframework.context.annotation.Configuration;
         ),
         servers = {
                 @Server(url = "http://localhost:8080", description = "Servidor Local de Desarrollo"),
-                @Server(url = "https://ejercicio7.onrender.com", description = "Servidor en la Nube (Render)")
+                @Server(url = "https://eje-07.onrender.com", description = "Servidor en Producción (Render)")
         }
 )
 public class SwaggerConfig {
